@@ -26,7 +26,6 @@ resource "hm_k8s_cluster" "example-k8s-cluster" {
   high_availability = false
   version = "v1.22.17"
   network_driver = "flannel"
-  ingress = true
 
   preset_id = data.hm_k8s_preset.example-k8s-preset-master.id
 }
@@ -45,7 +44,6 @@ resource "hm_k8s_cluster" "example-k8s-cluster" {
 - `configuration` (Block List, Max: 1) Configuration for master nodes (see [below for nested schema](#nestedblock--configuration))
 - `description` (String) Description for K8S cluster
 - `high_availability` (Boolean) High Availability for K8S cluster
-- `ingress` (Boolean) Add ingress for K8S cluster
 - `network_id` (String) ID of VPC for K8S cluster
 - `preset_id` (Number) Preset ID for nodes in group
 - `project_id` (Number) Project ID for K8S cluster

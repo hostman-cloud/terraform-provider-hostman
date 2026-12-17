@@ -2,12 +2,12 @@
 page_title: "hm_k8s_configurator Data Source - Hostman"
 subcategory: ""
 description: |-
-  Configurator data source that provides information about available hardware parameters with their restrictions with filtering and selection suitable one. All parameters are filters, so you can use only needed. Available configurators may be retrieved from API https://hostman.com/api/v1/configurator/k8s
+  Configurator data source that provides information about available hardware parameters with their restrictions with filtering and selection suitable one. All parameters are filters, so you can use only needed. Available configurators may be retrieved from API https://hostman.com/api/v2/configurator/k8s and are verified against /api/v1/configurator/k8s/available https://hostman.com/api/v1/configurator/k8s/available.
 ---
 
 # hm_k8s_configurator (Data Source)
 
-Configurator data source that provides information about available hardware parameters with their restrictions with filtering and selection suitable one. All parameters are filters, so you can use only needed. Available configurators [may be retrieved from API](https://hostman.com/api/v1/configurator/k8s)
+Configurator data source that provides information about available hardware parameters with their restrictions with filtering and selection suitable one. All parameters are filters, so you can use only needed. Available configurators [may be retrieved from API](https://hostman.com/api/v2/configurator/k8s) and are verified against [/api/v1/configurator/k8s/available](https://hostman.com/api/v1/configurator/k8s/available).
 
 
 

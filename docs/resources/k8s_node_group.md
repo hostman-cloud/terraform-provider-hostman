@@ -26,7 +26,6 @@ resource "hm_k8s_cluster" "example-k8s-cluster" {
   high_availability = false
   version = "v1.22.17"
   network_driver = "flannel"
-  ingress = true
 
   preset_id = data.hm_k8s_preset.example-k8s-preset-master.id
 }

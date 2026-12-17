@@ -2,12 +2,12 @@
 page_title: "hm_k8s_preset Data Source - Hostman"
 subcategory: ""
 description: |-
-  Data source that provides bunch of useful parameters for filtering and suitable preset selection. All parameters are filters, so you can use only needed. Available presets may be retrieved from API https://hostman.com/api/v1/presets/k8s
+  Selects the first available Kubernetes preset matching the supplied filters from the API v2 catalog https://hostman.com/api/v2/presets/k8s verified against /api/v1/presets/k8s/available https://hostman.com/api/v1/presets/k8s/available. Set location to select a preset in the intended region.
 ---
 
 # hm_k8s_preset (Data Source)
 
-Data source that provides bunch of useful parameters for filtering and suitable preset selection. All parameters are filters, so you can use only needed. Available presets [may be retrieved from API](https://hostman.com/api/v1/presets/k8s)
+Selects the first available Kubernetes preset matching the supplied filters from the [API v2 catalog](https://hostman.com/api/v2/presets/k8s) verified against [/api/v1/presets/k8s/available](https://hostman.com/api/v1/presets/k8s/available). Set `location` to select a preset in the intended region.
 
 ## Usage examples
 
